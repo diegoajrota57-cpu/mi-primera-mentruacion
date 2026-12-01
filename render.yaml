@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: mi-primera-menstruacion
+    runtime: static
+    buildCommand: ''
+    staticPublishPath: .
